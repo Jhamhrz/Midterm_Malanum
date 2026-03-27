@@ -1,0 +1,167 @@
+
+.site-header {
+  background-color: #414549;
+  padding: 10px 20px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0; 
+  padding-bottom: 15px; 
+  border-bottom: 2px solid #6c757d;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header-bottom {
+display: flex;
+justify-content: center;
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 0.01px;
+  color: rgb(0, 0, 0);
+  flex-shrink: 0;
+  display: block;
+}
+
+.footer-w {
+  text-align: center;
+  padding: 0.01px;
+  color: rgb(0, 0, 0);
+  flex-shrink: 0;
+  display: block;
+  font-size: 0.5rem;
+}
+
+footer a {
+  color: rgb(0, 0, 0);
+}
+
+ul li a, 
+.header-bottom a {
+  display: block;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+ul li a:hover, 
+.header-bottom a:hover {
+  background-color: transparent;
+  border-bottom: 3px solid #6c757d;
+}
+
+ul li a.active, 
+.header-bottom a.active {
+  background-color: transparent;
+  border-bottom: 3px solid #6c757d;
+  font-weight: bold;
+}
+
+.pfp, .about-pfp {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6c757d;
+}
+
+.pfp { width: 300px; height: 300px; }
+.about-pfp { width: 120px; height: 120px; }
+
+.pfp2, .about-pfp2 {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #5a7d9a;
+}
+
+.pfp2 { width: 300px; height: 300px; }
+.about-pfp2 { width: 120px; height: 120px; }
+
+
+.pfp3, .about-pfp3 {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #496057;
+}
+
+.pfp3 { width: 300px; height: 300px; }
+.about-pfp3 { width: 120px; height: 120px; }
+
+.pfp4, .about-pfp4 {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #343a40;
+}
+
+.pfp4 { width: 300px; height: 300px; }
+.about-pfp4 { width: 120px; height: 120px; }
+
+h1, p {
+    text-align: center;
+}
+
+
+.Midterm {
+  display: block;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.white {
+    color: white;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  font-weight: bold;
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  background: #fdfdfd;
+}
+
+.contact-form button {
+  background-color: #333;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #454d70;
+}
